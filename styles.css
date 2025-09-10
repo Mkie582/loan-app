@@ -14,7 +14,7 @@ padding-bottom: 10px;
 }
 
 .hero {
-    background: url(images/african-american-business-man\ 1.png);
+    background: url(african-american-business-man\ 1.png);
     height: 100vh;
     background-position: center;
     background-size: cover;
@@ -382,7 +382,7 @@ input {
 /* end of page 5 */
 
 .heros {
-    background: url(images/african-american-business-man\ 1.png);
+    background: url(african-american-business-man\ 1.png);
     height: 100vh;
     background-position: center;
     background-size: cover;
@@ -449,7 +449,7 @@ h2 {
 @media (max-width: 768px) {
 
     .heros {
-    background: url(images/african-american-business-man\ 1.png);
+    background: url(african-american-business-man\ 1.png);
     height: 110vh;
     background-position: center;
     background-size: cover;
